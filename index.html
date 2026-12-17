@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Kõnele — Eesti keel A2</title>
+  <meta name="description" content="Duolingo-style Estonian A2 practice app for iPhone with 10 units, 40 interactive lessons, listening drills, SRS flashcards, and A2 grammar guides." />
+
+  <!-- iPhone Home Screen / Standalone PWA meta -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Kõnele A2" />
+  <meta name="theme-color" content="#0072ce" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="app"></div>
+  <div id="sheet-overlay" class="overlay hidden"></div>
+  <div id="lesson-overlay" class="overlay hidden"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data/units-part1.js"></script>
+  <script src="./data/units-part2.js"></script>
+  <script src="./data/grammar.js"></script>
+  <script src="./js/store.js"></script>
+  <script src="./js/audio.js"></script>
+  <script src="./js/mascot.js"></script>
+  <script src="./js/lesson-engine.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
